@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Deteksi Phishing Otomatis</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%9B%A1%EF%B8%8F%3C/text%3E%3C/svg%3E" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <style>
+    :root {
+      --bg: #f6f7fb; --card: #fff; --ink: #1f2937; --muted: #6b7280;
+      --line: #e5e7eb; --safe: #16a34a; --warn: #d97706; --bad: #dc2626;
+      --brand: #1d4ed8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--ink);
+      font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    header { background: #0f172a; color: #fff; padding: 22px 24px; }
+    header h1 { margin: 0 0 4px; font-size: 22px; }
+    header p { margin: 0; color: #94a3b8; font-size: 13px; }
+    main { max-width: 1100px; margin: 0 auto; padding: 24px; display: grid; gap: 20px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 20px; }
+    .card h2 { margin: 0 0 14px; font-size: 16px; }
+    form { display: flex; gap: 10px; flex-wrap: wrap; }
+    input[type=text] {
+      flex: 1; min-width: 260px; padding: 11px 13px; border: 1px solid #cbd5e1;
+      border-radius: 8px; font-size: 15px;
+    }
+    button {
+      padding: 11px 22px; border: 0; border-radius: 8px; background: var(--brand);
+      color: #fff; font-size: 15px; cursor: pointer;
+    }
+    button:disabled { opacity: .55; cursor: wait; }
+    .hint { color: var(--muted); font-size: 12px; margin: 8px 0 0; }
+    .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; }
+    .tile { border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; }
+    .tile span { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .04em; }
+    .tile strong { display: block; font-size: 24px; margin-top: 2px; }
+    .result { display: none; margin-top: 18px; border-top: 1px solid var(--line); padding-top: 16px; }
+    .result.show { display: block; }
+    .badge {
+      display: inline-block; padding: 4px 12px; border-radius: 999px;
+      color: #fff; font-weight: 600; font-size: 13px; text-transform: uppercase;
+    }
+    .aman { background: var(--safe); } .mencurigakan { background: var(--warn); }
+    .phishing { background: var(--bad); } .error { background: var(--muted); }
+    .result-title { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .result-title code { color: var(--muted); word-break: break-all; }
+    .score { font-size: 26px; font-weight: 700; margin-left: auto; }
+    ul.reasons { margin: 12px 0 0; padding-left: 20px; }
+    ul.reasons li { margin: 2px 0; }
+    dl.meta { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; margin: 16px 0 0; }
+    dl.meta div { background: #f8fafc; border-radius: 8px; padding: 10px 12px; }
+    dl.meta dt { color: var(--muted); font-size: 12px; }
+    dl.meta dd { margin: 2px 0 0; font-weight: 600; }
+    .note { margin-top: 14px; padding: 10px 12px; border-radius: 8px; background: #fffbeb; color: #92400e; font-size: 13px; }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); }
+    th { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .03em; }
+    td.url { max-width: 380px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .row-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 12px; }
+    .row-head h2 { margin: 0; }
+    .muted { color: var(--muted); font-size: 12px; }
+    .empty { color: var(--muted); padding: 18px 0; text-align: center; }
+    @media (max-width: 600px) { .score { margin-left: 0; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Deteksi &amp; Klasifikasi Phishing Otomatis</h1>
+    <p>Scan satu URL, lihat label, skor, dan alasan singkat. Sistem bersifat advisory.</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Scan URL</h2>
+      <form id="scan-form">
+        <input id="url-input" type="text" placeholder="https://contoh.com/login" autocomplete="off" required />
+        <button id="scan-btn" type="submit">Scan</button>
+      </form>
+      <p class="hint">Contoh: <code>http://paypal-verify-login.xyz/account</code>. Tanpa https:// akan ditambahkan otomatis.</p>
+      <div id="result" class="result"></div>
+    </section>
+
+    <section class="card">
+      <div class="row-head">
+        <h2>Statistik <span id="stats-days">7</span> Hari Terakhir</h2>
+        <span class="muted" id="updated-at"></span>
+      </div>
+      <div class="tiles">
+        <div class="tile"><span>Total scan</span><strong id="total">0</strong></div>
+        <div class="tile"><span>Aman</span><strong id="count-aman" style="color:var(--safe)">0</strong></div>
+        <div class="tile"><span>Mencurigakan</span><strong id="count-mencurigakan" style="color:var(--warn)">0</strong></div>
+        <div class="tile"><span>Phishing</span><strong id="count-phishing" style="color:var(--bad)">0</strong></div>
+      </div>
+      <div style="margin-top:18px"><canvas id="chart" height="110"></canvas></div>
+    </section>
+
+    <section class="card">
+      <div class="row-head">
+        <h2>Riwayat Scan</h2>
+        <button id="refresh-btn" type="button" style="background:#334155">Refresh</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>URL</th><th>Label</th><th>Keyakinan</th><th>Waktu</th><th>Status</th></tr>
+          </thead>
+          <tbody id="history-body">
+            <tr><td colspan="5" class="empty">Belum ada scan.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const $ = (sel) => document.querySelector(sel);
+    const LABEL_TEXT = { aman: "Aman", mencurigakan: "Mencurigakan", phishing: "Phishing" };
+    let chart = null;
+
+    async function api(path, options) {
+      const res = await fetch(path, options);
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error(data.detail || `HTTP ${res.status}`);
+      return data;
+    }
+
+    function fmtTime(iso) {
+      return new Date(iso).toLocaleString("id-ID", { dateStyle: "short", timeStyle: "short" });
+    }
+
+    function renderResult(r) {
+      const label = r.label || "error";
+      const confidence = r.confidence == null ? "-" : Math.round(r.confidence * 100) + "%";
+      const meta = [
+        ["Umur domain", r.domain_age_days == null || r.domain_age_days < 0 ? "Tidak diketahui" : r.domain_age_days + " hari"],
+        ["SSL valid", r.ssl_valid ? "Ya" : "Tidak"],
+        ["Redirect", r.redirect_count ?? "-"],
+        ["Form password", r.has_login_form ? "Ya" : "Tidak"],
+        ["Judul halaman", r.page_title || "-"],
+        ["Model", r.model_version || "-"],
+      ];
+      $("#result").innerHTML = `
+        <div class="result-title">
+          <span class="badge ${label}">${LABEL_TEXT[label] || label}</span>
+          <code>${escapeHtml(r.url)}</code>
+          <span class="score">${confidence}</span>
+        </div>
+        <ul class="reasons">${r.reasons.map((x) => `<li>${escapeHtml(x)}</li>`).join("")}</ul>
+        <dl class="meta">${meta.map(([k, v]) => `<div><dt>${k}</dt><dd>${escapeHtml(String(v))}</dd></div>`).join("")}</dl>
+        ${r.note ? `<div class="note">${escapeHtml(r.note)}</div>` : ""}
+        <p class="hint">Keyakinan = probabilitas model untuk label yang dipilih, bukan bukti pasti.</p>`;
+      $("#result").classList.add("show");
+    }
+
+    function showError(message) {
+      $("#result").innerHTML = `<div class="note">${escapeHtml(message)}</div>`;
+      $("#result").classList.add("show");
+    }
+
+    function escapeHtml(value) {
+      const div = document.createElement("div");
+      div.textContent = value;
+      return div.innerHTML;
+    }
+
+    function renderHistory(rows) {
+      const body = $("#history-body");
+      if (!rows.length) {
+        body.innerHTML = '<tr><td colspan="5" class="empty">Belum ada scan.</td></tr>';
+        return;
+      }
+      body.innerHTML = rows.map((r) => `
+        <tr>
+          <td class="url" title="${escapeHtml(r.url)}">${escapeHtml(r.url)}</td>
+          <td><span class="badge ${r.label || "error"}">${LABEL_TEXT[r.label] || r.label || "-"}</span></td>
+          <td>${r.confidence == null ? "-" : Math.round(r.confidence * 100) + "%"}</td>
+          <td>${fmtTime(r.submitted_at)}</td>
+          <td>${escapeHtml(r.status)}</td>
+        </tr>`).join("");
+    }
+
+    function renderChart(stats) {
+      const labels = stats.days.map((d) => d.date.slice(5));
+      const series = [
+        ["aman", "#16a34a"], ["mencurigakan", "#d97706"], ["phishing", "#dc2626"],
+      ];
+      const datasets = series.map(([key, color]) => ({
+        label: LABEL_TEXT[key],
+        data: stats.days.map((d) => d[key]),
+        backgroundColor: color,
+        borderRadius: 4,
+      }));
+      if (chart) chart.destroy();
+      chart = new Chart($("#chart"), {
+        type: "bar",
+        data: { labels, datasets },
+        options: {
+          responsive: true,
+          scales: {
+            x: { stacked: true, grid: { display: false } },
+            y: { stacked: true, beginAtZero: true, ticks: { precision: 0 } },
+          },
+          plugins: { legend: { position: "bottom" } },
+        },
+      });
+    }
+
+    async function load() {
+      try {
+        const [rows, stats] = await Promise.all([api("/history?limit=50"), api("/stats?days=7")]);
+        renderHistory(rows);
+        renderChart(stats);
+        const total = Object.values(stats.totals).reduce((a, b) => a + b, 0);
+        $("#total").textContent = total;
+        for (const label of Object.keys(LABEL_TEXT)) {
+          $("#count-" + label).textContent = stats.totals[label] || 0;
+        }
+        $("#updated-at").textContent = "Diperbarui " + new Date().toLocaleTimeString("id-ID");
+      } catch (err) {
+        showError("Gagal memuat dashboard: " + err.message);
+      }
+    }
+
+    $("#scan-form").addEventListener("submit", async (event) => {
+      event.preventDefault();
+      const button = $("#scan-btn");
+      button.disabled = true;
+      button.textContent = "Memindai...";
+      try {
+        const result = await api("/scan", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ url: $("#url-input").value }),
+        });
+        renderResult(result);
+        await load();
+      } catch (err) {
+        showError("Scan gagal: " + err.message);
+      } finally {
+        button.disabled = false;
+        button.textContent = "Scan";
+      }
+    });
+
+    $("#refresh-btn").addEventListener("click", load);
+    load();
+    setInterval(load, 30000);
+  </script>
+</body>
+</html>

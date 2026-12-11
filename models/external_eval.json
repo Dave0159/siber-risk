@@ -1,0 +1,6065 @@
+{
+  "model_version": "rf-phishtank-v3",
+  "evaluated_at": "2026-12-11T13:58:47.654325+00:00",
+  "sources": {
+    "phishing": "OpenPhish public feed (https://openphish.com/feed.txt)",
+    "aman": "Tranco top-1M (https://tranco-list.eu), training domains removed"
+  },
+  "domain_age_source": "RDAP (rdap.org); -1 when lookup fails",
+  "rows": 600,
+  "label_counts": {
+    "phishing": 300,
+    "aman": 300
+  },
+  "reachable": {
+    "phishing": 252,
+    "aman": 162
+  },
+  "binary_0_5": {
+    "name": "model.predict (P(phishing) >= 0.5)",
+    "threshold": 0.5,
+    "rows": 600,
+    "accuracy": 0.9533,
+    "labels": [
+      "aman",
+      "phishing"
+    ],
+    "confusion_matrix": [
+      [
+        294,
+        6
+      ],
+      [
+        22,
+        278
+      ]
+    ],
+    "phishing_precision": 0.9789,
+    "phishing_recall": 0.9267
+  },
+  "operational_0_65": {
+    "name": "label phishing di /scan (>= 0.65)",
+    "threshold": 0.65,
+    "rows": 600,
+    "accuracy": 0.9217,
+    "labels": [
+      "aman",
+      "phishing"
+    ],
+    "confusion_matrix": [
+      [
+        297,
+        3
+      ],
+      [
+        44,
+        256
+      ]
+    ],
+    "phishing_precision": 0.9884,
+    "phishing_recall": 0.8533
+  },
+  "mencurigakan_0_35_0_65": 47,
+  "details": [
+    {
+      "url": "https://facebook-login0.blogspot.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9628,
+      "p_phishing": 0.67,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://www.facebook-login0.blogspot.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9628,
+      "p_phishing": 0.67,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://check-poins-19.daphneyemmaed9359zmd1.workers.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": -1,
+      "p_phishing": 0.945,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://www.projeto-facebook.vercel.app/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2509,
+      "p_phishing": 0.915,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://www.instagram-seven-xi.vercel.app/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2509,
+      "p_phishing": 0.8875,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://morquexalenthis-drelzavolarium-plunvexorith-bravandral.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.83,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://www.facebook-three-xi.vercel.app/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2509,
+      "p_phishing": 0.8575,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://instagram-seven-xi.vercel.app/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 2509,
+      "p_phishing": 0.745,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://www.facebook-seven-xi.vercel.app/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2509,
+      "p_phishing": 0.8575,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://instagram-three-xi.vercel.app/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2509,
+      "p_phishing": 0.8079,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://www.instagram-three-xi.vercel.app/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2509,
+      "p_phishing": 0.8875,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://www.leyyaeom2b-1712cb4013.vercel.app/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2509,
+      "p_phishing": 0.98,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://facebookmail-facebook.blogspot.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9628,
+      "p_phishing": 0.55,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://www.facebookmail-facebook.blogspot.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9628,
+      "p_phishing": 0.455,
+      "predicted": "aman",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://www.instagram-open.blogspot.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9628,
+      "p_phishing": 0.725,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://www.instagramlogin08.blogspot.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9628,
+      "p_phishing": 0.52,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://www.xfinityteamlogin.weebly.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 2,
+      "domain_age_days": 7562,
+      "p_phishing": 0.7,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://www.xfinityteamhelper.weebly.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 2,
+      "domain_age_days": 7562,
+      "p_phishing": 0.335,
+      "predicted": "aman",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://updatedmailingonanotherlevel.weebly.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 7562,
+      "p_phishing": 0.565,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://welcome-ledger-to-com-strt-cdn.typedream.app/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2149,
+      "p_phishing": 0.91,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://hk-e1v.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.5575,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://www.documents72881.click/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 5,
+      "p_phishing": 0.66,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://id3171.business-hub-agency.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 224,
+      "p_phishing": 0.97,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://www.roblox.com.et/communities/7947109941/Theyknowland25",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.925,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://lively-swan-22a665.netlify.app/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.885,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://www.facebook-ilham.blogspot.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 9628,
+      "p_phishing": 0.565,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://amazoneclone.devv.in/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 95,
+      "p_phishing": 0.495,
+      "predicted": "aman",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://asd2-36h.pages.dev/customer-preferences/edit/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.77,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://zhekiss.github.io/amazon-copy/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 5025,
+      "p_phishing": 0.58,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://id20.business-partner-page.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.91,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://manasviwable09.github.io/Netflix-clone/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 5025,
+      "p_phishing": 0.76,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://www.instagramlogin-k.blogspot.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9628,
+      "p_phishing": 0.715,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://www.facebook-login-login.blogspot.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9628,
+      "p_phishing": 0.745,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://www.yendiband.com/wp-content/languages/gxcvola/cpfwzrt/vtgqred/ki/new.html",
+      "reachable": true,
+      "has_login_form": true,
+      "redirect_count": 0,
+      "domain_age_days": 3951,
+      "p_phishing": 0.64,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://www.zeta-facebook.blogspot.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9628,
+      "p_phishing": 0.65,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://obn-cleak-arthik.pages.dev/help/contact/423326968309799appeals/submit-appeal-form/returnappeals/submit-appeal-form/return/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.885,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://www.roblox.com.pt/users/638006714101/profile",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.915,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://metamask-docs-fbv47wj26-consensys-ddffed67.vercel.app/embedded-wallets/sdk/ios/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2509,
+      "p_phishing": 0.91,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://funnyofficial887-tech.github.io/",
+      "reachable": true,
+      "has_login_form": true,
+      "redirect_count": 0,
+      "domain_age_days": 5025,
+      "p_phishing": 0.8287,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://facebook-login-redirect.blogspot.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9628,
+      "p_phishing": 0.695,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://www.facebook-login-redirect.blogspot.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9628,
+      "p_phishing": 0.705,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://priyankashelkecloudb5-web.github.io/Netflix-clone/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 5025,
+      "p_phishing": 0.6637,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://ncpm9-h3z-a1bg-kamze-11-10-2026-aa.pages.dev/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.925,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://gitanjali2006.github.io/Netflix-Clone/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 5025,
+      "p_phishing": 0.78,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://facebook-www.blogspot.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9628,
+      "p_phishing": 0.49,
+      "predicted": "aman",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://www.facebook-www.blogspot.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 9628,
+      "p_phishing": 0.615,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://facebooklogininfo.blogspot.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9628,
+      "p_phishing": 0.41,
+      "predicted": "aman",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://www.facebooklogininfo.blogspot.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9628,
+      "p_phishing": 0.415,
+      "predicted": "aman",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://trezor-io--guide-us.pages.dev/robots.txt/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.84,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://ylpt5-6u4-dpdb-dl6vz-10122026-aa.pages.dev/welcome?welcome=108301087216066&token248=108301087216066&name_token136=Mistray%20Art",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.99,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://disputation-premise-3e44.s4525.workers.dev/analysis_workspace/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.865,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://quartzemberlyn.pro/",
+      "reachable": true,
+      "has_login_form": true,
+      "redirect_count": 1,
+      "domain_age_days": 10,
+      "p_phishing": 0.385,
+      "predicted": "aman",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://www.customernew.pivotino.com/a/pages/login-phone.php",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2438,
+      "p_phishing": 0.85,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://obn-cleak-arthik.pages.dev/help/contact/200768177547404appeals/submit-appeal-form/returnappeals/submit-appeal-form/return/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.885,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://publication-gazette-5aa6.s3227.workers.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.955,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://www.facebooklogin99999.blogspot.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9628,
+      "p_phishing": 0.525,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://www.facebbook-login.blogspot.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 9628,
+      "p_phishing": 0.735,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://facebbook-login.blogspot.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9628,
+      "p_phishing": 0.735,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://revelation-mystery-08bf.s3143.workers.dev/Confirm_Identity_Credentials/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.95,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://www.facebookfakelogin.blogspot.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9628,
+      "p_phishing": 0.415,
+      "predicted": "aman",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://obn-cleak-arthik.pages.dev/help/contact/72087879691260appeals/submit-appeal-form/returnappeals/submit-appeal-form/return/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.875,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://sp5ct12-ravkuni-biz.pages.dev/send_appeal_request",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.85,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://obn-cleak-arthik.pages.dev/help/contact/746480871396003appeals/submit-appeal-form/returnappeals/submit-appeal-form/return/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.885,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://obn-cleak-arthik.pages.dev/help/contact/appeals/submit-appeal-form/returnappeals/submit-appeal-form/return/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.75,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://obn-cleak-arthik.pages.dev/help/contact/678514522897565appeals/submit-appeal-form/returnappeals/submit-appeal-form/return/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.885,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://obn-cleak-arthik.pages.dev/helpappeals/submit-appeal-form/return/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.735,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://obn-cleak-arthik.pages.dev/help/contact/270594890751968/appeals/submit-appeal-form/return/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.885,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://obn-cleak-arthik.pages.dev/help/contact/481984372510203appeals/submit-appeal-form/returnappeals/submit-appeal-form/return/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.885,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://auth-secure.me/E.JzQN2bhVJkrnusY",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 619,
+      "p_phishing": 0.95,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://www.facebooklogin21.blogspot.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9628,
+      "p_phishing": 0.5,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://www.facebookloginss.blogspot.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9628,
+      "p_phishing": 0.405,
+      "predicted": "aman",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://actseraing.be/cz/ipc29ji77znxesfo2hsikps9/",
+      "reachable": true,
+      "has_login_form": true,
+      "redirect_count": 0,
+      "domain_age_days": 352,
+      "p_phishing": 0.6,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://aramex.eq-track-au.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 1,
+      "p_phishing": 0.655,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://aramex.ey-track-au.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 0,
+      "p_phishing": 0.47,
+      "predicted": "aman",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://aramex.et-track-au.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 0,
+      "p_phishing": 0.47,
+      "predicted": "aman",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://facebook-find.blogspot.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9628,
+      "p_phishing": 0.635,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://restoration-conservation-becf.s4210.workers.dev/Authenticate_Identity_Endorsements/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.95,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://o8m7gss-nqg1oxxzdu3-m82y0rff-mxm26qpmlgg-jo6yhko4jdc.pages.dev/welcome?welcome=227241913986012&sttboi=227241913986012&class_nameboi=BWL%20Indonesia",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.99,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://facebookloginss.blogspot.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9628,
+      "p_phishing": 0.41,
+      "predicted": "aman",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://www.meme-facebook.blogspot.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9628,
+      "p_phishing": 0.65,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://y6bgp-jop-l2fd-dhydp-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://sp20ct-darsom-biz-velqek-pranik.pages.dev/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.895,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://vh1qh-fcy-smt-w4dw-w7opi.pages.dev/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.87,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://mavluko-dazrani-kelmoro.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://nexqelbravplavath-zunmorxendrix-xelquorium.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.865,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://velzuko-davmari-kavzani.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://zunqelplavmorquanthium-bravxendrix-nexvath.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.87,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://rulzani-kavmuko-veldari.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://qelplavxunbravath-morzendrix-nexquorium.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.855,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://zavdari-kelmuko-dorkavi.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.925,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://kavzari-dazmuko-zermelo.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://morxelquendralis-bravzunplavix-qeldrath.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.855,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://zunxelplavquorium-morbravendral-qelnexdrix.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.865,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://zorkumo-mervani-zavlori.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.925,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://davzumo-velrani-kervelo.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://xelzunbravquanthium-morqelplavix-nexdral.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.855,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://8pii3-m99-4omy-79qe0-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://ravzelo-kelmuko-zarkani-cu.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.92,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://nexqelplavundral-xelmorbravath-zunquorium.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.875,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://xelbravmorzunquorium-plavqelath-nexdrix.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.875,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://l6qez-vqg-gt4d-wql9s-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.945,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://sp20ct-molqen-biz-hersak-dravim.pages.dev/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.895,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://zavmuko-velrani-kelmoro.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://mavzari-kelmuko-zorkelo.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://cr863-3tu-vcov-h7uty-10122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.945,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://m66sz-9uw-rh18-emyre-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://xb66o-yy8-j5px-oh5el-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://zulvori-mavdari-kelmuko.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.925,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://zermuko-ravdari-kelvani.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.925,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://murzavi-zermuko-kavlori.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://xelbravplazunenthium-qelmorxandral-nexorith.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.855,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://nexzunmorplazenthium-xelbravqelath-drix.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.855,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://zavkumo-ravmelo-kervani.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.925,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://plavbravzunmorquanthium-xelqendral-nexvix.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.875,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://plavmorquexandral-zunbraventhium-qeldrix.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.855,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://z8a2r-9a1-1gwg-5tfvi-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://xc83m-amn-q7en-abq4u-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.945,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://qelbravzunmorplavix-xelnexandral-dorith.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.875,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://velmari-kelmuko-zavzani.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.925,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://zulvani-mavkelo-ravzari.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.925,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://gaf48-olb-65kc-kxnpq-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://qgw4c-gs6-7v50-eomcz-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://zulmero-velkavi-ravzani.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.925,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://33ees-mrd-mi6p-2ua7q-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.945,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://mcc4r-mn9-3ztw-t4wfe-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.945,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://nexbravplazunquanthium-morxelendrix-qelath.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.865,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://plavqelbravundralis-morzunxeth-nexvorith.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.855,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://ravkumo-dorkelo-zulzani.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://dorkavi-velzani-mavkulo.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.925,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://facebook7-facebook.blogspot.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9628,
+      "p_phishing": 0.515,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://www.facebook7-facebook.blogspot.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9628,
+      "p_phishing": 0.505,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://9p8m1k-qw999agreg-5k1m8p-qw644c24y.pages.dev/welcome_aboard?welcome=10009568686956300&token248=10009568686956300&name_token136=DELLA%20Cleaning%20-%20Bulgaria",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.99,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://sp20ct-dravis-biz-prenok-zalqem.pages.dev/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.885,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://krxfm-whz-sjv8-0xx70-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://g13tr-nk7-55kx-fd2ek-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://i6tx1-d4j-8i64-h0vk1-10122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://v123q-ewp-kbrl-tarvk-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://facebook-ng.blogspot.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9628,
+      "p_phishing": 0.48,
+      "predicted": "aman",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://www.facebook-ng.blogspot.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9628,
+      "p_phishing": 0.575,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://www.facebook-space.blogspot.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9628,
+      "p_phishing": 0.725,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://www.facebook-in.blogspot.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9628,
+      "p_phishing": 0.575,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://www.cadmin.krakenexg.cc/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 10,
+      "p_phishing": 0.425,
+      "predicted": "aman",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://revelation-recognition-55bf.s3143.workers.dev/Confirm_Identity_Credentials/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.975,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://validat3ws-inicar.iceiy.com/?i=1",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2196,
+      "p_phishing": 0.9275,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://goo.su/UB3dx",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2736,
+      "p_phishing": 0.835,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://grandprize121.blogspot.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9628,
+      "p_phishing": 0.345,
+      "predicted": "aman",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://aramex.wf-track-au.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2,
+      "p_phishing": 0.685,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://ceruos.click/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 10,
+      "p_phishing": 0.4263,
+      "predicted": "aman",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://www.coinbases-support.vercel.app/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2509,
+      "p_phishing": 0.9117,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://softly-gracie-614.rehost.page/proom.html",
+      "reachable": true,
+      "has_login_form": true,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.885,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://htrdts9.pages.dev/-/zh/gp/video/search/ref=atv_dp_pd_dir?phrase=David%20Thacker&ie=UTF8",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.635,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://get-reward-topmidasbuy.event-en.com/play/?ttclid=E_C_P_CuEBHKWKodrWmFtxS0lF_se-yJj8HFudwmBHMbEu_uiNJK8HETTy3w5bfd-6M8kbT3otbhCMOuF5PUyBvi-RirCXXbatKkOFKiipKR-9m42A3QINY3Fuyult0TprW-XWRGpI-vhGA0K_pPak5uVevch817S8Eu190BtB56tEjthWFJFLWznHR2w8et9kOuCFpRns8wdEHpeJKEowHRMwVVPAHan1t_uMo66ZJ_Q8gq1lDjbRSfyDF3vRHln5LdrU_nQCbv2qXckPABw8WKMH3P4AMoPQc9U83cgU7Ap8XxCzBeOiEgR2Mi4w",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 49,
+      "p_phishing": 0.995,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://2026sp88.vip/m/register?codeNumber=0100104",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 155,
+      "p_phishing": 0.785,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://att-mail-107819.weeblysite.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 5105,
+      "p_phishing": 0.845,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://happiness.com.ar/swiss-pass/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.9083,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://happiness.com.ar/swiss-pass/card.php",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.82,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://www.mchughluxury.com/545445454412.html",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 1676,
+      "p_phishing": 0.765,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://adobe-secure-37344.vercel.app/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2509,
+      "p_phishing": 0.965,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://regeslmabigen47.site/success-login/neues26a2sui55ss/aos566a2cd5a477w85a63c22a45.php?ID-connect?q=df&ehome&j-oin-us.x=75fc50479c59b0af4c7b30954327060175fc50479c59b0af4c7b309543270601",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 1,
+      "p_phishing": 1.0,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://www.onlinetrdenizmobil.vercel.app/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2509,
+      "p_phishing": 0.7717,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://nexqelzunvath-bravmorplaxium-xeldorith.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.86,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://storage-data-us2-document-sign-review-1058775-folder-k058692.b-cdn.net/docfile/outlook-com.html",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 3881,
+      "p_phishing": 0.735,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://wwwexoduscom.vercel.app/contact.html",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2509,
+      "p_phishing": 0.79,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://hakanackgz.github.io/netflix-clone/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 5025,
+      "p_phishing": 0.52,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://instagram-baittouts-login.blogspot.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9628,
+      "p_phishing": 0.66,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://sena-facebook.blogspot.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9628,
+      "p_phishing": 0.635,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://www.instagram-users.blogspot.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9628,
+      "p_phishing": 0.72,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://facebookloginguidance.blogspot.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9628,
+      "p_phishing": 0.415,
+      "predicted": "aman",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://www.ly-facebook.blogspot.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9628,
+      "p_phishing": 0.575,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://facebookloginconfirm.blogspot.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9628,
+      "p_phishing": 0.515,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://www.facebookloginconfirm.blogspot.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9628,
+      "p_phishing": 0.49,
+      "predicted": "aman",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://www.instagramlogin24.blogspot.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9628,
+      "p_phishing": 0.52,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://www.facebookbfacebook.blogspot.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9628,
+      "p_phishing": 0.2,
+      "predicted": "aman",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://zorkavi-kelmoro-velzani-a69.pages.dev/welcome?welcome=113838113861870&sttnap=113838113861870&class_namenap=Shasta%20Kids%20Dentistry",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.975,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://mighty-galaxy-401606.framer.app/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": -1,
+      "p_phishing": 0.905,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://site-live-ldger.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.8,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://obn-cleak-arthik.pages.dev/help/appeals/submit-appeal-form/returnappeals/submit-appeal-form/return/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.75,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://www.instagramfollowers146.blogspot.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9628,
+      "p_phishing": 0.295,
+      "predicted": "aman",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://linkedin-verificatio-oknf.bolt.host/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 756,
+      "p_phishing": 0.945,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://e.vg/GdPWTayFc#alor@0c633cd9122006f8725245bcccc28f55748d.org",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 4545,
+      "p_phishing": 0.915,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://faceebook.blogspot.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9628,
+      "p_phishing": 0.345,
+      "predicted": "aman",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://www.faceebook.blogspot.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 9628,
+      "p_phishing": 0.32,
+      "predicted": "aman",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://mbmjy-p3q-uze2-jox40-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://r4vs5-8zp-lmoz-d0pwx-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://mfv0f-hor-kvff-k8pt6-10122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.945,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://m1nv2-06h-wjhu-pgj3c-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://se7w0-3ok-7qx7-wzs38-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.93,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://2z4lp-zzs-m4f8-38917-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://w6z6p-b58-n0g4-twvvn-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://95imc-7pz-t6db-m21pa-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://vfk9h-39w-nt96-m5iyc-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://ssql8-7sr-kyll-1ml95-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://a16d7-m5o-4vzg-ifjem-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://aix37-b6k-s2a5-csvsy-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.945,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://eorkh-uia-pv0y-t7umr-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://rmzg0-ca1-q4ex-yc7eo-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://kp3ku-x4m-rovv-odx53-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://p135u-gen-fp9t-78qsn-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://wb2bw-30r-gfvf-szci9-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://0bsxc-gh7-r6uq-ok7kd-10122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://velzari-morkelo-ravdani.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://ravmuko-zeldari-korzavi.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.925,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://a8o1m-8pu-rzc6-xijdl-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://5sxbz-yi5-zjuw-d7q89-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://2rxli-8b5-csjx-75hz7-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://6f5xc-0cc-o34y-dh4ld-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://rhqqy-sbu-1wx2-uykke-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://2i8m1-jwc-hpi6-vkb4a-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://e62p1-3n9-dc5h-n96vz-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://92l7c-w6v-dhc6-3xnpi-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://3pr3s-3jh-7fpd-7tjwp-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.945,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://murkelo-vazrani-davzumo.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://7ykht-0ee-17ed-i4340-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://0ru5n-k7l-u1yq-5cni4-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://bx6qn-i0l-ihn3-cud3f-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.945,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://9zblc-imi-vsts-yjksy-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://3ax2n-k2a-oglf-c9o87-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://eoyyr-0wr-vm5d-1gjrf-10122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.945,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://sp20ct-lernix-biz-varsok-pelnim.pages.dev/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.885,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://0f29e-5n5-z267-ic7lq-10122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://iab67-swx-fo0p-e3s7m-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.945,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://31doa-r4q-luq7-77ixu-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://4sr7f-oo3-i7ht-i24ux-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://mavlori-zavkelo-rulzani-4c5.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://6p5y9-4pr-imxi-4qxg8-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://8knzc-6jg-4w5q-ggcuy-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.945,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://c5khn-282-yyyd-76u1x-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.92,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://t87jq-wtj-9gas-bucno-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://8i557-vw2-pdh2-lsqw6-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.92,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://morbravxelanthium-zunqelplavix-nexdorith.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.855,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://klsub-sjd-pdtn-n5638-10122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.945,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://5zhvl-woj-zbcf-s2xb6-10122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.945,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://006c9-h6o-y3ka-yjwsr-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://b33dc-bso-tiyi-idm22-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://mavzuko-kelrani-vorzelo.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://naqcs-1pi-8quf-ifjte-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://2k671-r37-y90g-kqxox-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://0nebj-oem-dzac-7tcmh-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://727yc-z2w-nsnc-gljka-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.945,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://00rtg-yn2-8nw4-ii2r9-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.93,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://l4i2m-s00-ccp5-9qw3v-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.93,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://kavzari-ravmuko-zelvani.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.925,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://2jxkp-x94-qr0v-izxb1-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.945,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://n0v5y-hal-w24d-lmrsc-10122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://hvulj-p0j-nc3w-2escg-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://gsozc-pg1-nxng-a8v60-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.945,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://fq3jj-3ez-6061-5b7xw-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://korzelo-mavlori-dazkumo.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://0dmdv-fq7-0vqd-i40ne-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.945,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://k61px-lzk-7hoa-jq2t1-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://xsb6n-tpt-k6x0-n0lyq-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.945,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://8vyza-ser-ftl0-kjv9e-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.945,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://12dp7-dty-8k97-2u0dx-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://sp20ct-zernik-biz-molqas-dravel.pages.dev/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.885,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://omlz2-2n5-bcs9-oncyj-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://sp20ct-hervas-biz-lorqem-pranik.pages.dev/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.885,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://5a0zt-251-6km4-8wn9s-10122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://bmq7j-zmr-t3x7-xonb6-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://e1e26-90s-81lc-swzsw-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.92,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://xzs38-zf5-36hu-l4x7h-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.93,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://598uv-4ya-dvrb-2qf98-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.93,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://c3irr-wzu-bxdj-u8fyy-10122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://yg9to-psx-ar19-pohsb-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://ag9tv-kwc-w3x9-ig8m9-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.945,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://dvdwq-7m9-dhvn-xl3r9-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.945,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://qq1bm-31r-xnql-ohxt2-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://6i9wg-85g-1nfl-1suoq-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://yxzo2-2ip-lf2v-81uu3-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://7tu1w-bf8-aa97-21srx-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.92,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://8enrb-1s0-rd2x-ju2zx-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.945,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://rtenu-z7z-092x-n2p6e-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://7x0rl-a3n-e42j-nrqv2-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://uwffi-u8y-wl7g-akf5i-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.945,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://rzady-c1x-v51l-yxkzy-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.945,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://0n48w-p4s-tp1v-mnwhs-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.945,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://m0kou-v48-c1og-1j6tr-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://vznqb511mj-xhrmw81ren-1e8g4g-bm418k.pages.dev/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.97,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://rulmero-kervani-zavzuko-1pm.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://l8oaj-mv4-d52n-a0o8e-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://sas2k-0bq-g4zd-sql6n-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.945,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://mwrqw-7hc-ivz4-qhsy0-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.945,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://s449p-j2d-ohms-1ruz5-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://zkxqz-wl5-d2rn-p1zqy-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://p5phl-i87-kdkp-htbq5-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://f5v1a-ugo-7u0e-kdl13-10122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://h33we-a1r-i0bl-d79rb-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://mtt65-7ki-wbtd-ab04s-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://1wp9h-ouu-xoq6-d2693-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.92,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://yw91u-jax-dov8-dqdgr-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://od9uk-ikk-kyvy-2kr5e-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://23ahj-kdv-20ot-4fjke-10122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.945,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://kuec8-jpa-jzu3-hx8z0-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://rmakq-ej8-uco9-qsx2q-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://9mxlz-5t1-sg02-x5wus-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://zermavi-kavlori-muzkelo.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.925,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://78q1m-e0r-10vw-velnp-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://murvani-zavkori-kelmero.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://yxr41-kmn-5spm-1gbob-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://6q6gh-1me-mr3q-rzah6-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.94,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "http://yj35t-jns-kcsb-iuxm3-09122026-aa.pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2291,
+      "p_phishing": 0.935,
+      "predicted": "phishing",
+      "truth": "phishing"
+    },
+    {
+      "url": "https://ezviz7.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 4715,
+      "p_phishing": 0.125,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://fbcdn.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.0,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://gstatic.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 6877,
+      "p_phishing": 0.08,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://akamai.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 10145,
+      "p_phishing": 0.025,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://hicloudcam.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 4550,
+      "p_phishing": 0.005,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://akamaiedge.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9199,
+      "p_phishing": 0.0,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://azure.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 2,
+      "domain_age_days": 11735,
+      "p_phishing": 0.035,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://centinel-analytica.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 543,
+      "p_phishing": 0.5,
+      "predicted": "phishing",
+      "truth": "aman"
+    },
+    {
+      "url": "https://appsflyersdk.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2685,
+      "p_phishing": 0.0,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://akadns.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 10074,
+      "p_phishing": 0.025,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://mail.ru/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.07,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://googletagmanager.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 5508,
+      "p_phishing": 0.01,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://googlevideo.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 8601,
+      "p_phishing": 0.0,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://gwfb.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 7120,
+      "p_phishing": 0.01,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://domaincontrol.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.1967,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://triplinkintl.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 2,
+      "domain_age_days": 2060,
+      "p_phishing": 0.13,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://aaplimg.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 4951,
+      "p_phishing": 0.03,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://dzen.ru/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 9242,
+      "p_phishing": 0.04,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://trafficmanager.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 7686,
+      "p_phishing": 0.015,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://gtld-servers.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 11986,
+      "p_phishing": 0.02,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://cloud.microsoft/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 4094,
+      "p_phishing": 0.08,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://office.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 11715,
+      "p_phishing": 0.025,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://fastly.net/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 5715,
+      "p_phishing": 0.035,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://apple-dns.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 4579,
+      "p_phishing": 0.035,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://whatsapp.net/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 6503,
+      "p_phishing": 0.11,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://x.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.05,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://pv-cdn.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2093,
+      "p_phishing": 0.215,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://doubleclick.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.105,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://googleusercontent.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 6597,
+      "p_phishing": 0.015,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://youtu.be/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 6927,
+      "p_phishing": 0.05,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://h264.io/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2803,
+      "p_phishing": 0.3,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://googlesyndication.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 8725,
+      "p_phishing": 0.035,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://cloudflare.net/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 6505,
+      "p_phishing": 0.0,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://zoom.us/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 8996,
+      "p_phishing": 0.04,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://goo.gl/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 7842,
+      "p_phishing": 0.0,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://icloud.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 10192,
+      "p_phishing": 0.02,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://wa.me/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 6349,
+      "p_phishing": 0.06,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://adobe.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 14634,
+      "p_phishing": 0.025,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://tiktok.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 11100,
+      "p_phishing": 0.02,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://gvt1.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 6856,
+      "p_phishing": 0.06,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://gandi.net/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 2,
+      "domain_age_days": 10065,
+      "p_phishing": 0.035,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://googledomains.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 8524,
+      "p_phishing": 0.04,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://windowsupdate.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 10734,
+      "p_phishing": 0.175,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://skype.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 2,
+      "domain_age_days": 8632,
+      "p_phishing": 0.05,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://myfritz.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.1155,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://digicert.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 10966,
+      "p_phishing": 0.08,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://a2z.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 11691,
+      "p_phishing": 0.035,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://tiktokcdn.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 3369,
+      "p_phishing": 0.015,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://edgekey.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9199,
+      "p_phishing": 0.02,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://lsrelayaccess.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 3599,
+      "p_phishing": 0.04,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://spotify.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 2,
+      "domain_age_days": 7537,
+      "p_phishing": 0.105,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://opera.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 10103,
+      "p_phishing": 0.025,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://amazonvideo.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 10836,
+      "p_phishing": 0.06,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://vimeo.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 8031,
+      "p_phishing": 0.03,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://aws.dev/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.07,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://dotaplabs.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2003,
+      "p_phishing": 0.08,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://baidu.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.0,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://epicgames.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 11658,
+      "p_phishing": 0.03,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://qq.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 11544,
+      "p_phishing": 0.04,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://ntp.org/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 10919,
+      "p_phishing": 0.04,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://3gppnetwork.org/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 8976,
+      "p_phishing": 0.04,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://tiktokv.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 3369,
+      "p_phishing": 0.06,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://cdninstagram.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 4607,
+      "p_phishing": 0.0,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://nginx.org/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 8023,
+      "p_phishing": 0.015,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://intuit.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 11984,
+      "p_phishing": 0.02,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://workers.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 2,
+      "domain_age_days": -1,
+      "p_phishing": 0.2,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://cdn77.org/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 5021,
+      "p_phishing": 0.1,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://f5.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 11151,
+      "p_phishing": 0.09,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://t.me/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 6048,
+      "p_phishing": 0.055,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://edgesuite.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9383,
+      "p_phishing": 0.005,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://nginx.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 2,
+      "domain_age_days": 8023,
+      "p_phishing": 0.055,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://yandex.ru/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.0,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://supertms.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 3879,
+      "p_phishing": 0.0358,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://sentry.io/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 5361,
+      "p_phishing": 0.025,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://msn.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 11719,
+      "p_phishing": 0.04,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://astrumu.io/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 189,
+      "p_phishing": 0.73,
+      "predicted": "phishing",
+      "truth": "aman"
+    },
+    {
+      "url": "https://chatgpt.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 1471,
+      "p_phishing": 0.09,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://2mdn.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 7892,
+      "p_phishing": 0.035,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://virginm.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 7219,
+      "p_phishing": 0.02,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://ui.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 11561,
+      "p_phishing": 0.0,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://root-servers.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 11483,
+      "p_phishing": 0.02,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://w2rt6byl5nf1opmc-a.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 29,
+      "p_phishing": 0.685,
+      "predicted": "phishing",
+      "truth": "aman"
+    },
+    {
+      "url": "https://azurefd.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 3138,
+      "p_phishing": 0.05,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://reddit.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.015,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://gvt2.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 6856,
+      "p_phishing": 0.06,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://aliyuncs.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 5367,
+      "p_phishing": 0.02,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://amazon.dev/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2885,
+      "p_phishing": 0.115,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://fastly-edge.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 1434,
+      "p_phishing": 0.025,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://t-online.de/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": -1,
+      "p_phishing": 0.305,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://webex.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 10164,
+      "p_phishing": 0.025,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://akam.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 10133,
+      "p_phishing": 0.005,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://openai.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 7265,
+      "p_phishing": 0.045,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://samsung.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 2,
+      "domain_age_days": 11700,
+      "p_phishing": 0.085,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://yandex.net/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 2,
+      "domain_age_days": 9523,
+      "p_phishing": 0.045,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://spo-msedge.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 3278,
+      "p_phishing": 0.075,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://adobe.io/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 2,
+      "domain_age_days": 5386,
+      "p_phishing": 0.05,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://android.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 10763,
+      "p_phishing": 0.05,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://registrar-servers.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.065,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://lencr.org/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 2,
+      "domain_age_days": 2355,
+      "p_phishing": 0.06,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://office365.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 7843,
+      "p_phishing": 0.03,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://nflxso.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 3912,
+      "p_phishing": 0.095,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://ytimg.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 6939,
+      "p_phishing": 0.01,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://outlook.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 2,
+      "domain_age_days": 11803,
+      "p_phishing": 0.085,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://dns-parking.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2684,
+      "p_phishing": 0.02,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://apache.org/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 11567,
+      "p_phishing": 0.025,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://windows.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 4,
+      "domain_age_days": 11414,
+      "p_phishing": 0.195,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://static.microsoft/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.035,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://cloudflare-dns.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 3180,
+      "p_phishing": 0.015,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://tm-azurefd.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 947,
+      "p_phishing": 0.32,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://shopify.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 7945,
+      "p_phishing": 0.055,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://akamaized.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 4650,
+      "p_phishing": 0.01,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://forms.gle/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2859,
+      "p_phishing": 0.0,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://trbcdn.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 3546,
+      "p_phishing": 0.095,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://okcdn.ru/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 5062,
+      "p_phishing": 0.055,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://mybluehost.me/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.3757,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://crashlytics.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 5802,
+      "p_phishing": 0.07,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://jomodns.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 6381,
+      "p_phishing": 0.025,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://tbcache.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 5965,
+      "p_phishing": 0.02,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://discord.gg/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 4305,
+      "p_phishing": 0.04,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://meraki.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 2,
+      "domain_age_days": 8739,
+      "p_phishing": 0.05,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://telegram.org/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 8396,
+      "p_phishing": 0.02,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://forter.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 9451,
+      "p_phishing": 0.02,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://ipify.org/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 4722,
+      "p_phishing": 0.035,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://gravatar.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 8183,
+      "p_phishing": 0.02,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://pages.dev/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 2,
+      "domain_age_days": 2291,
+      "p_phishing": 0.09,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://archive.ph/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.015,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://samsungcloud.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 2,
+      "domain_age_days": 6355,
+      "p_phishing": 0.09,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://paypal.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 2,
+      "domain_age_days": 10011,
+      "p_phishing": 0.275,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://reg.ru/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 7710,
+      "p_phishing": 0.0,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://amazon-adsystem.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 5564,
+      "p_phishing": 0.005,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://firefox-portal-detection.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 162,
+      "p_phishing": 0.64,
+      "predicted": "phishing",
+      "truth": "aman"
+    },
+    {
+      "url": "https://discord.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9531,
+      "p_phishing": 0.02,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://dnsowl.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 6177,
+      "p_phishing": 0.025,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://hcaptcha.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 3254,
+      "p_phishing": 0.14,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://macromedia.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 12265,
+      "p_phishing": 0.0,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://ksyuncdn.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 4404,
+      "p_phishing": 0.0375,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://pki.goog/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 3833,
+      "p_phishing": 0.005,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://mts.ru/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 10614,
+      "p_phishing": 0.04,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://doi.org/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 10188,
+      "p_phishing": 0.04,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://example.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 11442,
+      "p_phishing": 0.02,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://google-analytics.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 2,
+      "domain_age_days": 7815,
+      "p_phishing": 0.105,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://telekom.net/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 2,
+      "domain_age_days": 10788,
+      "p_phishing": 0.085,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://quickconnect.to/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 4756,
+      "p_phishing": 0.01,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://skyhigh.cloud/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 2125,
+      "p_phishing": 0.1475,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://ax-msedge.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 1009,
+      "p_phishing": 0.14,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://manulife-sinochem.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9731,
+      "p_phishing": 0.08,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://youtube-nocookie.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 6530,
+      "p_phishing": 0.045,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://archive.is/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 5322,
+      "p_phishing": 0.025,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://omtrdc.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 6714,
+      "p_phishing": 0.02,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://soundcloud.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 7809,
+      "p_phishing": 0.01,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://nflximg.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 8198,
+      "p_phishing": 0.02,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://playstation.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9803,
+      "p_phishing": 0.005,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://awswaf.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 4084,
+      "p_phishing": 0.055,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://kaspersky.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 10655,
+      "p_phishing": 0.03,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://medium.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 10425,
+      "p_phishing": 0.025,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://scorecardresearch.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 2,
+      "domain_age_days": 6979,
+      "p_phishing": 0.1,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://unity3d.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 7741,
+      "p_phishing": 0.145,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://msedge.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 5382,
+      "p_phishing": 0.025,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://app-measurement.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 4192,
+      "p_phishing": 0.005,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://ttdns2.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 1927,
+      "p_phishing": 0.27,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://vk.ru/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 10038,
+      "p_phishing": 0.04,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://iiko.it/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 4748,
+      "p_phishing": 0.0,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://azureedge.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 4705,
+      "p_phishing": 0.005,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://bbc.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 13663,
+      "p_phishing": 0.04,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://crcdn.pro/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 904,
+      "p_phishing": 0.43,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://publicnode.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 3768,
+      "p_phishing": 0.0,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://comcast.net/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 3,
+      "domain_age_days": 10669,
+      "p_phishing": 0.18,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://avcdn.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 3692,
+      "p_phishing": 0.005,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://app-analytics-services.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 1085,
+      "p_phishing": 0.295,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://sciencedirect.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 10866,
+      "p_phishing": 0.045,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://netcraze.io/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.1155,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://googletagservices.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 6567,
+      "p_phishing": 0.015,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://withgoogle.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 6597,
+      "p_phishing": 0.065,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://criteo.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 7846,
+      "p_phishing": 0.02,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://stripe.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 11413,
+      "p_phishing": 0.025,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://weather.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 11812,
+      "p_phishing": 0.02,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://wsdvs.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 4553,
+      "p_phishing": 0.005,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://hichina.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 11189,
+      "p_phishing": 0.02,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://twitch.tv/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 6394,
+      "p_phishing": 0.04,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://xiaomi.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 2,
+      "domain_age_days": 8543,
+      "p_phishing": 0.05,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://spov-msedge.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2961,
+      "p_phishing": 0.01,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://adtrafficquality.google/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 2,
+      "domain_age_days": -1,
+      "p_phishing": 0.385,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://cdngslb.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 3014,
+      "p_phishing": 0.05,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://amplitude.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 11173,
+      "p_phishing": 0.005,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://mtgglobals.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 1404,
+      "p_phishing": 0.005,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://shopifysvc.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 3359,
+      "p_phishing": 0.005,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://xcal.tv/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 6411,
+      "p_phishing": 0.0,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://akamaihd.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 6296,
+      "p_phishing": 0.02,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://applovin.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 5641,
+      "p_phishing": 0.12,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://googleblog.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 2,
+      "domain_age_days": 8931,
+      "p_phishing": 0.13,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://demdex.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 6695,
+      "p_phishing": 0.02,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://shifen.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9263,
+      "p_phishing": 0.025,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://ttvnw.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 5105,
+      "p_phishing": 0.0,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://bytefcdn-oversea.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 1618,
+      "p_phishing": 0.04,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://canva.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 9351,
+      "p_phishing": 0.025,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://t.co/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.055,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://aliyuncsslbintl.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 1159,
+      "p_phishing": 0.065,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://msftconnecttest.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 4633,
+      "p_phishing": 0.01,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://dnsmadeeasy.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9425,
+      "p_phishing": 0.005,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://rbxcdn.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 4894,
+      "p_phishing": 0.025,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://yandexcloud.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 3052,
+      "p_phishing": 0.015,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://brave.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 11407,
+      "p_phishing": 0.005,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://sfx.ms/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 5207,
+      "p_phishing": 0.0,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://who.int/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 10416,
+      "p_phishing": 0.04,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://onelink.me/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 2,
+      "domain_age_days": 4397,
+      "p_phishing": 0.08,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://cpanel.net/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 9525,
+      "p_phishing": 0.02,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://alibabadns.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 5016,
+      "p_phishing": 0.0,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://r2zb9by05ne1mdf3-a.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 12,
+      "p_phishing": 0.755,
+      "predicted": "phishing",
+      "truth": "aman"
+    },
+    {
+      "url": "https://pushy.io/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 3591,
+      "p_phishing": 0.11,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://telecid.ru/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 1344,
+      "p_phishing": 0.49,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://linktr.ee/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.0,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://cdn-apple.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 5880,
+      "p_phishing": 0.025,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://alidns.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 6512,
+      "p_phishing": 0.02,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://wixsite.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 5329,
+      "p_phishing": 0.025,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://ailawandorder.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 1385,
+      "p_phishing": 0.155,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://mobile.de/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": -1,
+      "p_phishing": 0.415,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://datadoghq.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 5998,
+      "p_phishing": 0.0475,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://zendesk.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 7878,
+      "p_phishing": 0.05,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://anthropic.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 9200,
+      "p_phishing": 0.03,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://online-metrix.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 6526,
+      "p_phishing": 0.01,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://slack.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 12469,
+      "p_phishing": 0.005,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://nflxvideo.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 5678,
+      "p_phishing": 0.005,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://googleadservices.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 8575,
+      "p_phishing": 0.015,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://nature.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 5,
+      "domain_age_days": 11810,
+      "p_phishing": 0.14,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://chatgpt.site/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 1471,
+      "p_phishing": 0.265,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://reuters.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.1155,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://www.gov.uk/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 5191,
+      "p_phishing": 0.005,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://ozon.ru/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 10532,
+      "p_phishing": 0.04,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://yccdn.ru/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 498,
+      "p_phishing": 0.495,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://ip-api.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 5344,
+      "p_phishing": 0.0462,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://wac-msedge.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 1469,
+      "p_phishing": 0.115,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://avast.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 2,
+      "domain_age_days": 10658,
+      "p_phishing": 0.035,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://tiktokcdn-us.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 1941,
+      "p_phishing": 0.03,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://vercel-dns-016.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 678,
+      "p_phishing": 0.595,
+      "predicted": "phishing",
+      "truth": "aman"
+    },
+    {
+      "url": "https://telegram.me/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 4721,
+      "p_phishing": 0.07,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://ggpht.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 6903,
+      "p_phishing": 0.01,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://launchdarkly.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 4531,
+      "p_phishing": 0.0,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://booking.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 10465,
+      "p_phishing": 0.02,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://jsdelivr.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 5321,
+      "p_phishing": 0.02,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://media-amazon.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 3766,
+      "p_phishing": 0.015,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://wsj.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.07,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://grammarly.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 6371,
+      "p_phishing": 0.0525,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://casalemedia.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 2,
+      "domain_age_days": 8818,
+      "p_phishing": 0.085,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://miui.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 9137,
+      "p_phishing": 0.05,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://wiley.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 11748,
+      "p_phishing": 0.025,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://launchpad.net/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 8354,
+      "p_phishing": 0.025,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://vungle.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 2,
+      "domain_age_days": 5890,
+      "p_phishing": 0.045,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://heytapmobile.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2740,
+      "p_phishing": 0.0,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://gamepass.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 8961,
+      "p_phishing": 0.02,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://cloudflareinsights.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2659,
+      "p_phishing": 0.125,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://php.net/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 10615,
+      "p_phishing": 0.04,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://douyincdn.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 3286,
+      "p_phishing": 0.01,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://msftncsi.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 7700,
+      "p_phishing": 0.02,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://appsflyer.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 5694,
+      "p_phishing": 0.0525,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://imcmdb.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 4673,
+      "p_phishing": 0.025,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://byteoversea.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 3369,
+      "p_phishing": 0.02,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://myhuaweicloud.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 3341,
+      "p_phishing": 0.04,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://vkuserphoto.ru/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 1747,
+      "p_phishing": 0.1,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://name-services.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9313,
+      "p_phishing": 0.02,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://alicdn.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 6743,
+      "p_phishing": 0.02,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://trustpilot.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.2392,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://weibo.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.0,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://amazon.co.uk/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 11693,
+      "p_phishing": 0.115,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://rubiconproject.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 2,
+      "domain_age_days": 7163,
+      "p_phishing": 0.11,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://dynatrace.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 8022,
+      "p_phishing": 0.035,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://autodesk.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 13644,
+      "p_phishing": 0.08,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://on.aws/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 1898,
+      "p_phishing": 0.065,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://paloaltonetworks.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 7963,
+      "p_phishing": 0.05,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://okta.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 8217,
+      "p_phishing": 0.05,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://clarity.ms/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 3538,
+      "p_phishing": 0.095,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://volcfcdndvs.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 1932,
+      "p_phishing": 0.015,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://vedcdnlb.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 1941,
+      "p_phishing": 0.1692,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://nvidia.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 2,
+      "domain_age_days": 12288,
+      "p_phishing": 0.045,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://cdc.gov/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 2,
+      "domain_age_days": 10662,
+      "p_phishing": 0.045,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://smartadserver.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 2,
+      "domain_age_days": 8950,
+      "p_phishing": 0.08,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://grammarly.io/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 4321,
+      "p_phishing": 0.0375,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://xboxlive.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 9151,
+      "p_phishing": 0.02,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://tradingview.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 6109,
+      "p_phishing": 0.065,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://plex.direct/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.1155,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://steamserver.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 6755,
+      "p_phishing": 0.01,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://naver.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": -1,
+      "p_phishing": 0.0,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://branch.io/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 5509,
+      "p_phishing": 0.05,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://ea.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 12294,
+      "p_phishing": 0.04,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://bilibili.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 2,
+      "domain_age_days": 8086,
+      "p_phishing": 0.14,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://ok.ru/",
+      "reachable": true,
+      "has_login_form": true,
+      "redirect_count": 0,
+      "domain_age_days": 10264,
+      "p_phishing": 0.005,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://elasticbeanstalk.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 5819,
+      "p_phishing": 0.005,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://netease.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 10473,
+      "p_phishing": 0.02,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://dotomi.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 9622,
+      "p_phishing": 0.02,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://dashnxdomain.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 5056,
+      "p_phishing": 0.0,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://bsky.app/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 1536,
+      "p_phishing": 0.08,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://awsglobalaccelerator.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2936,
+      "p_phishing": 0.03,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://cookiedatabase.org/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2894,
+      "p_phishing": 0.0,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://twimg.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 6653,
+      "p_phishing": 0.01,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://live-video.net/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2695,
+      "p_phishing": 0.085,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://aliyun.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 2,
+      "domain_age_days": 7014,
+      "p_phishing": 0.04,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://browser-intake-datadoghq.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2318,
+      "p_phishing": 0.18,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://cdnbuild.net/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2226,
+      "p_phishing": 0.1192,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://google.cn/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 8670,
+      "p_phishing": 0.035,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://allawnos.com/",
+      "reachable": false,
+      "has_login_form": false,
+      "redirect_count": 0,
+      "domain_age_days": 2165,
+      "p_phishing": 0.1492,
+      "predicted": "aman",
+      "truth": "aman"
+    },
+    {
+      "url": "https://wps.com/",
+      "reachable": true,
+      "has_login_form": false,
+      "redirect_count": 1,
+      "domain_age_days": 12373,
+      "p_phishing": 0.04,
+      "predicted": "aman",
+      "truth": "aman"
+    }
+  ]
+}

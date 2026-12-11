@@ -1,0 +1,69 @@
+{
+  "version": "rf-phishtank-v3",
+  "feature_names": [
+    "url_length",
+    "subdomain_count",
+    "suspicious_keyword_count",
+    "special_char_ratio",
+    "digit_ratio",
+    "hyphen_count",
+    "has_ip",
+    "has_at",
+    "path_depth",
+    "has_https",
+    "domain_age_days",
+    "redirect_count",
+    "has_login_form"
+  ],
+  "trained_at": "2026-12-11T13:31:00.882589+00:00",
+  "thresholds": {
+    "phishing": 0.65,
+    "mencurigakan": 0.35
+  },
+  "dataset": {
+    "name": "PhishTank + Alexa URL benchmark (Vrbancic et al. 2020, via pirocheto/phishing-url)",
+    "license": "CC BY 4.0",
+    "rows": 11430,
+    "train_rows": 9152,
+    "test_rows": 2278,
+    "split": "GroupShuffleSplit by domain, 20% test",
+    "class_counts": {
+      "aman": 5715,
+      "phishing": 5715
+    }
+  },
+  "metrics": {
+    "accuracy": 0.8898,
+    "labels": [
+      "aman",
+      "phishing"
+    ],
+    "confusion_matrix": [
+      [
+        1083,
+        142
+      ],
+      [
+        109,
+        944
+      ]
+    ],
+    "per_class": {
+      "aman": {
+        "precision": 0.9086,
+        "recall": 0.8841,
+        "f1-score": 0.8962
+      },
+      "phishing": {
+        "precision": 0.8692,
+        "recall": 0.8965,
+        "f1-score": 0.8827
+      }
+    }
+  },
+  "label_mapping": {
+    "rule": "P(phishing) >= 0.65 -> phishing, >= 0.35 -> mencurigakan, else aman",
+    "phishing": 0.65,
+    "mencurigakan": 0.35
+  }
+}
