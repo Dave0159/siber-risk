@@ -1,7 +1,5 @@
 # Deteksi & Klasifikasi Phishing Otomatis
 
-MVP sesuai dokumen perencanaan: input URL, scraping metadata, ekstraksi fitur,
-klasifikasi Random Forest dari dataset publik asli, riwayat dan statistik di satu dashboard.
 
 ## Struktur
 
